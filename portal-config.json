@@ -1,0 +1,71 @@
+{
+  "portalName": "Global Career & Internship Portal",
+  "environment": "production",
+  "domainName": "internships.cloudstudio.io",
+  "enableSsl": true,
+  "vm": {
+    "instanceName": "internship-portal-vm-prod",
+    "region": "us-east-1",
+    "availabilityZone": "us-east-1a",
+    "os": "ubuntu-24.04",
+    "instanceType": "t3.medium",
+    "keyPairName": "internship-portal-deploy-key",
+    "ebsSizeGb": 40,
+    "ebsIops": 3000,
+    "ebsEncrypted": true,
+    "assignPublicIp": true,
+    "vpcCidr": "10.20.0.0/16",
+    "subnetCidr": "10.20.1.0/24",
+    "nodeVersion": "22",
+    "processManager": "systemd",
+    "securityRules": [
+      {
+        "id": "sg-https",
+        "protocol": "tcp",
+        "port": 443,
+        "label": "HTTPS Portal Traffic",
+        "cidr": "0.0.0.0/0",
+        "enabled": true
+      },
+      {
+        "id": "sg-http",
+        "protocol": "tcp",
+        "port": 80,
+        "label": "HTTP Redirect to HTTPS",
+        "cidr": "0.0.0.0/0",
+        "enabled": true
+      },
+      {
+        "id": "sg-app",
+        "protocol": "tcp",
+        "port": 3000,
+        "label": "Node Upstream (Internal)",
+        "cidr": "10.20.0.0/16",
+        "enabled": true
+      },
+      {
+        "id": "sg-ssh",
+        "protocol": "tcp",
+        "port": 22,
+        "label": "SSH Admin Access",
+        "cidr": "203.0.113.10/32",
+        "enabled": true
+      }
+    ]
+  },
+  "storage": {
+    "bucketName": "cloud-internship-portal-storage",
+    "resumePrefix": "resumes/",
+    "assetsPrefix": "assets/",
+    "encryption": "AES256",
+    "versioning": true,
+    "blockPublicAccess": true,
+    "lifecycleArchiveDays": 90,
+    "corsAllowedOrigin": "https://internships.cloudstudio.io",
+    "enableEfs": false,
+    "efsMountPath": "/mnt/efs/portal",
+    "enableCloudFront": true,
+    "iamRoleName": "InternshipPortalEC2Role",
+    "maxUploadMb": 10
+  }
+}

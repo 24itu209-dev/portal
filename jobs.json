@@ -1,0 +1,435 @@
+[
+  {
+    "id": "job-apex-cloud-sre",
+    "title": "Cloud Infrastructure & AWS Storage Intern",
+    "company": "Apex Cloud Systems",
+    "companyTier": "Global Enterprise",
+    "department": "Cloud Infrastructure",
+    "location": "Seattle, WA",
+    "workMode": "Hybrid",
+    "employmentType": "Internship + PPO",
+    "stipendMonthlyUsd": 4800,
+    "fteConversionRange": "$105k–$125k FTE Track",
+    "relatedCourseIds": [
+      "crs-aws-devops",
+      "crs-free-aws-essentials",
+      "crs-cld-terraform-iac",
+      "crs-cybersecurity"
+    ],
+    "skills": [
+      "AWS EC2",
+      "Amazon S3",
+      "Terraform",
+      "Linux",
+      "Nginx"
+    ],
+    "spotsRemaining": 4,
+    "deadline": "2027-02-20",
+    "summary": "Automate EC2 VM provisioning, configure S3 lifecycle and KMS encryption policies, and support multi-region production portals.",
+    "status": "Open"
+  },
+  {
+    "id": "job-cloudscale-eks",
+    "title": "Kubernetes & Platform DevOps Intern",
+    "company": "CloudScale Global",
+    "companyTier": "Cloud Partner",
+    "department": "Cloud Infrastructure",
+    "location": "San Jose, CA",
+    "workMode": "Hybrid",
+    "employmentType": "Internship + PPO",
+    "stipendMonthlyUsd": 5000,
+    "fteConversionRange": "$115k–$138k FTE Track",
+    "relatedCourseIds": [
+      "crs-cld-eks-k8s",
+      "crs-free-docker-k8s",
+      "crs-cld-finops-sre"
+    ],
+    "skills": [
+      "Kubernetes",
+      "AWS EKS",
+      "Helm",
+      "ArgoCD",
+      "Prometheus"
+    ],
+    "spotsRemaining": 3,
+    "deadline": "2027-03-01",
+    "summary": "Maintain EKS multi-tenant clusters, build GitOps deployment pipelines, and monitor SLO latency dashboards.",
+    "status": "Open"
+  },
+  {
+    "id": "job-azureforge-infra",
+    "title": "Hybrid Cloud & Serverless Engineering Trainee",
+    "company": "AzureForge Enterprise",
+    "companyTier": "Enterprise Tech",
+    "department": "Cloud Infrastructure",
+    "location": "Remote (US)",
+    "workMode": "Remote",
+    "employmentType": "Graduate Trainee",
+    "stipendMonthlyUsd": 4400,
+    "fteConversionRange": "$96k–$116k FTE Track",
+    "relatedCourseIds": [
+      "crs-cld-azure-hybrid",
+      "crs-cld-serverless",
+      "crs-cld-gcp-sre"
+    ],
+    "skills": [
+      "Azure",
+      "AWS Lambda",
+      "Terraform",
+      "Bicep",
+      "Linux"
+    ],
+    "spotsRemaining": 5,
+    "deadline": "2027-03-10",
+    "summary": "Build serverless APIs, hybrid cloud networking topologies, and automated cost governance templates.",
+    "status": "Open"
+  },
+  {
+    "id": "job-meridian-fullstack",
+    "title": "Software Engineering Intern — Core Systems & Web",
+    "company": "Meridian FinTech Corp",
+    "companyTier": "Global Enterprise",
+    "department": "Software Engineering",
+    "location": "Austin, TX",
+    "workMode": "Hybrid",
+    "employmentType": "Internship + PPO",
+    "stipendMonthlyUsd": 4600,
+    "fteConversionRange": "$98k–$118k FTE Track",
+    "relatedCourseIds": [
+      "crs-fullstack-ts",
+      "crs-free-c-programming",
+      "crs-free-cpp-oop",
+      "crs-swe-python-fastapi"
+    ],
+    "skills": [
+      "TypeScript",
+      "Python",
+      "C++",
+      "React",
+      "Node.js"
+    ],
+    "spotsRemaining": 6,
+    "deadline": "2027-03-01",
+    "summary": "Develop high-availability React, Python, and C++ services, presigned S3 document workflows, and role-based APIs.",
+    "status": "Open"
+  },
+  {
+    "id": "job-hyperion-golang",
+    "title": "Systems & Distributed Backend Intern (C++, Go & Embedded C)",
+    "company": "Hyperion Networks",
+    "companyTier": "Global Enterprise",
+    "department": "Software Engineering",
+    "location": "San Francisco, CA",
+    "workMode": "On-Site",
+    "employmentType": "Internship + PPO",
+    "stipendMonthlyUsd": 5200,
+    "fteConversionRange": "$120k–$142k FTE Track",
+    "relatedCourseIds": [
+      "crs-swe-cpp-systems",
+      "crs-swe-embedded-c",
+      "crs-swe-golang-dist",
+      "crs-free-c-programming",
+      "crs-free-cpp-oop"
+    ],
+    "skills": [
+      "C",
+      "C++20",
+      "Go",
+      "RTOS",
+      "gRPC"
+    ],
+    "spotsRemaining": 3,
+    "deadline": "2027-02-28",
+    "summary": "Build low-latency C++20 network engines, Embedded C RTOS drivers, and distributed Go microservices.",
+    "status": "Open"
+  },
+  {
+    "id": "job-aurora-mobile-qa",
+    "title": "Full-Stack Mobile & SDET Automation Intern",
+    "company": "Aurora Consumer Tech",
+    "companyTier": "Enterprise Tech",
+    "department": "Software Engineering",
+    "location": "Remote (US)",
+    "workMode": "Remote",
+    "employmentType": "Paid Internship",
+    "stipendMonthlyUsd": 4300,
+    "fteConversionRange": "$94k–$112k FTE Track",
+    "relatedCourseIds": [
+      "crs-swe-react-native",
+      "crs-swe-qa-sdet",
+      "crs-fullstack-ts"
+    ],
+    "skills": [
+      "React Native",
+      "Playwright",
+      "TypeScript",
+      "Mobile CI"
+    ],
+    "spotsRemaining": 4,
+    "deadline": "2027-03-12",
+    "summary": "Ship React Native features and build automated Playwright E2E and k6 load test pipelines.",
+    "status": "Open"
+  },
+  {
+    "id": "job-vanguard-ai",
+    "title": "Applied AI & Python Data Pipelines Graduate Trainee",
+    "company": "Vanguard Data Group",
+    "companyTier": "Global Enterprise",
+    "department": "Data & AI",
+    "location": "Remote (US)",
+    "workMode": "Remote",
+    "employmentType": "Graduate Trainee",
+    "stipendMonthlyUsd": 4900,
+    "fteConversionRange": "$112k–$135k FTE Track",
+    "relatedCourseIds": [
+      "crs-data-ai",
+      "crs-free-python-data",
+      "crs-free-genai-prompting",
+      "crs-dai-mlops-kubeflow",
+      "crs-swe-python-fastapi"
+    ],
+    "skills": [
+      "Python",
+      "SQL",
+      "PyTorch",
+      "MLOps",
+      "ETL"
+    ],
+    "spotsRemaining": 3,
+    "deadline": "2027-02-25",
+    "summary": "Build scalable Python ETL pipelines reading from Amazon S3 data lakes and deploy evaluated ML microservices.",
+    "status": "Open"
+  },
+  {
+    "id": "job-helix-llm-agents",
+    "title": "Generative AI & RAG Systems Intern",
+    "company": "Helix Cognitive Labs",
+    "companyTier": "Global Enterprise",
+    "department": "Data & AI",
+    "location": "Boston, MA",
+    "workMode": "Hybrid",
+    "employmentType": "Internship + PPO",
+    "stipendMonthlyUsd": 5300,
+    "fteConversionRange": "$122k–$145k FTE Track",
+    "relatedCourseIds": [
+      "crs-dai-llm-agents",
+      "crs-free-genai-prompting",
+      "crs-dai-nlp-search",
+      "crs-dai-computer-vision"
+    ],
+    "skills": [
+      "LLM Engineering",
+      "Vector DB",
+      "Python",
+      "TypeScript",
+      "Evals"
+    ],
+    "spotsRemaining": 3,
+    "deadline": "2027-03-05",
+    "summary": "Architect hybrid RAG search pipelines, tool-calling AI assistants, and automated quality evaluation suites.",
+    "status": "Open"
+  },
+  {
+    "id": "job-strata-lakehouse",
+    "title": "Data Lakehouse & Analytics Engineering Intern",
+    "company": "Strata Financial Data",
+    "companyTier": "Enterprise Tech",
+    "department": "Data & AI",
+    "location": "New York, NY",
+    "workMode": "Hybrid",
+    "employmentType": "Paid Internship",
+    "stipendMonthlyUsd": 4700,
+    "fteConversionRange": "$104k–$124k FTE Track",
+    "relatedCourseIds": [
+      "crs-dai-spark-lakehouse",
+      "crs-dai-dbt-analytics",
+      "crs-free-python-data"
+    ],
+    "skills": [
+      "PySpark",
+      "dbt",
+      "Snowflake",
+      "Apache Kafka",
+      "SQL"
+    ],
+    "spotsRemaining": 4,
+    "deadline": "2027-03-18",
+    "summary": "Build Iceberg lakehouse tables, dbt dimensional models, and Kafka streaming ingestion pipelines.",
+    "status": "Open"
+  },
+  {
+    "id": "job-kestrel-iam",
+    "title": "Cloud Security & IAM Governance Intern",
+    "company": "Kestrel Security Labs",
+    "companyTier": "Enterprise Tech",
+    "department": "Cybersecurity",
+    "location": "Reston, VA",
+    "workMode": "On-Site",
+    "employmentType": "Paid Internship",
+    "stipendMonthlyUsd": 4500,
+    "fteConversionRange": "$102k–$120k FTE Track",
+    "relatedCourseIds": [
+      "crs-cybersecurity",
+      "crs-free-iam-zero-trust",
+      "crs-sec-iam-enterprise",
+      "crs-sec-grc-compliance"
+    ],
+    "skills": [
+      "IAM",
+      "VPC Security",
+      "KMS",
+      "SIEM",
+      "Linux"
+    ],
+    "spotsRemaining": 2,
+    "deadline": "2027-02-10",
+    "summary": "Audit Cognito authentication flows, enforce IMDSv2 and least-privilege IAM policies, and monitor CloudTrail alerts.",
+    "status": "Open"
+  },
+  {
+    "id": "job-aegis-appsec",
+    "title": "DevSecOps & SOC Threat Analyst Intern",
+    "company": "Aegis Cyber Defense",
+    "companyTier": "Global Enterprise",
+    "department": "Cybersecurity",
+    "location": "Dallas, TX",
+    "workMode": "Hybrid",
+    "employmentType": "Internship + PPO",
+    "stipendMonthlyUsd": 4700,
+    "fteConversionRange": "$106k–$128k FTE Track",
+    "relatedCourseIds": [
+      "crs-sec-appsec-devsecops",
+      "crs-sec-soc-blue-team",
+      "crs-sec-pentest-ethical",
+      "crs-sec-k8s-cloud-native",
+      "crs-free-sec-basics"
+    ],
+    "skills": [
+      "AppSec",
+      "Python",
+      "C Security",
+      "OWASP",
+      "Kubernetes Security"
+    ],
+    "spotsRemaining": 5,
+    "deadline": "2027-03-08",
+    "summary": "Automate CI security scanning, triage SIEM threat alerts, and harden containerized Kubernetes workloads.",
+    "status": "Open"
+  },
+  {
+    "id": "job-solaris-java",
+    "title": "Enterprise Java & Microservices Intern",
+    "company": "Solaris Global Consultancy",
+    "companyTier": "Global Enterprise",
+    "department": "Enterprise Systems",
+    "location": "Chicago, IL",
+    "workMode": "Hybrid",
+    "employmentType": "Internship + PPO",
+    "stipendMonthlyUsd": 4300,
+    "fteConversionRange": "$90k–$108k FTE Track",
+    "relatedCourseIds": [
+      "crs-java-spring",
+      "crs-free-dsa-prep",
+      "crs-ent-kafka-eda",
+      "crs-ent-payments-fintech"
+    ],
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "SQL",
+      "Docker"
+    ],
+    "spotsRemaining": 8,
+    "deadline": "2027-03-15",
+    "summary": "Deliver resilient Spring Boot microservices and payment ledger integrations for enterprise banking clients.",
+    "status": "Open"
+  },
+  {
+    "id": "job-veridian-erp",
+    "title": "Enterprise Systems & Database Engineering Trainee",
+    "company": "Veridian Global Consulting",
+    "companyTier": "Global Enterprise",
+    "department": "Enterprise Systems",
+    "location": "Atlanta, GA",
+    "workMode": "Hybrid",
+    "employmentType": "Graduate Trainee",
+    "stipendMonthlyUsd": 4200,
+    "fteConversionRange": "$92k–$110k FTE Track",
+    "relatedCourseIds": [
+      "crs-ent-dotnet-cloud",
+      "crs-ent-sap-btp",
+      "crs-ent-salesforce-crm",
+      "crs-ent-postgres-dba",
+      "crs-free-sql-postgres"
+    ],
+    "skills": [
+      "PostgreSQL",
+      ".NET 9",
+      "Salesforce",
+      "SAP BTP",
+      "SQL"
+    ],
+    "spotsRemaining": 6,
+    "deadline": "2027-03-22",
+    "summary": "Support enterprise ERP extensions, high-availability PostgreSQL clusters, and CRM cloud integrations.",
+    "status": "Open"
+  },
+  {
+    "id": "job-northstar-design",
+    "title": "Enterprise Product Design Systems Intern",
+    "company": "Northstar Digital Enterprise",
+    "companyTier": "Cloud Partner",
+    "department": "Design & Product",
+    "location": "New York, NY",
+    "workMode": "Hybrid",
+    "employmentType": "Paid Internship",
+    "stipendMonthlyUsd": 4200,
+    "fteConversionRange": "$92k–$110k FTE Track",
+    "relatedCourseIds": [
+      "crs-product-ux",
+      "crs-free-figma-basics",
+      "crs-des-design-tokens",
+      "crs-des-accessibility-wcag"
+    ],
+    "skills": [
+      "Figma",
+      "Design Systems",
+      "WCAG AA",
+      "Prototyping"
+    ],
+    "spotsRemaining": 2,
+    "deadline": "2027-03-10",
+    "summary": "Design accessible enterprise consoles, checkout flows, and component specifications in Figma.",
+    "status": "Open"
+  },
+  {
+    "id": "job-lumina-product",
+    "title": "Associate Product Manager & UX Research Intern",
+    "company": "Lumina Cloud SaaS",
+    "companyTier": "Enterprise Tech",
+    "department": "Design & Product",
+    "location": "Remote (US)",
+    "workMode": "Remote",
+    "employmentType": "Internship + PPO",
+    "stipendMonthlyUsd": 4500,
+    "fteConversionRange": "$100k–$122k FTE Track",
+    "relatedCourseIds": [
+      "crs-des-product-mgmt",
+      "crs-des-ux-research",
+      "crs-des-growth-analytics",
+      "crs-des-technical-writing",
+      "crs-free-pm-agile"
+    ],
+    "skills": [
+      "Technical PM",
+      "UX Research",
+      "Product Analytics",
+      "OpenAPI"
+    ],
+    "spotsRemaining": 3,
+    "deadline": "2027-03-20",
+    "summary": "Run customer discovery studies, write engineering PRDs, track onboarding funnels, and author API guides.",
+    "status": "Open"
+  }
+]

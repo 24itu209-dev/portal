@@ -1,0 +1,110 @@
+[
+  {
+    "id": "int-cloud-platform",
+    "title": "Cloud Infrastructure & Storage Intern",
+    "department": "Cloud Infrastructure",
+    "location": "Hybrid · Seattle, WA",
+    "duration": "12 Weeks · Summer 2027",
+    "stipendMonthlyUsd": 4800,
+    "spotsRemaining": 3,
+    "deadline": "2027-02-15",
+    "summary": "Automate EC2 provisioning pipelines, design S3 lifecycle policies, and monitor IAM least-privilege boundaries across student workloads.",
+    "skills": [
+      "AWS S3",
+      "Terraform",
+      "Linux",
+      "Nginx"
+    ],
+    "status": "Open"
+  },
+  {
+    "id": "int-fullstack-portal",
+    "title": "Full-Stack Software Engineering Intern",
+    "department": "Engineering",
+    "location": "Remote (US)",
+    "duration": "12 Weeks · Summer 2027",
+    "stipendMonthlyUsd": 4600,
+    "spotsRemaining": 5,
+    "deadline": "2027-02-28",
+    "summary": "Build high-throughput TypeScript APIs, presigned S3 upload workflows, and accessible candidate review tools for university recruiting.",
+    "skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "REST APIs"
+    ],
+    "status": "Open"
+  },
+  {
+    "id": "int-security-ops",
+    "title": "Cloud Security & IAM Intern",
+    "department": "Cloud Infrastructure",
+    "location": "On-Site · Austin, TX",
+    "duration": "10 Weeks · Summer 2027",
+    "stipendMonthlyUsd": 4500,
+    "spotsRemaining": 2,
+    "deadline": "2027-01-30",
+    "summary": "Harden EC2 IMDSv2 configurations, audit KMS bucket encryption policies, and validate VPC security group rules across environments.",
+    "skills": [
+      "IAM Policies",
+      "KMS",
+      "VPC Security",
+      "CloudTrail"
+    ],
+    "status": "Open"
+  },
+  {
+    "id": "int-product-design",
+    "title": "Product Design Systems Intern",
+    "department": "Product Design",
+    "location": "Hybrid · New York, NY",
+    "duration": "12 Weeks · Summer 2027",
+    "stipendMonthlyUsd": 4200,
+    "spotsRemaining": 2,
+    "deadline": "2027-03-10",
+    "summary": "Craft accessible applicant workflows, structured data tables, and responsive review interfaces for academic internship coordinators.",
+    "skills": [
+      "Figma",
+      "Design Systems",
+      "WCAG AA",
+      "Prototyping"
+    ],
+    "status": "Open"
+  },
+  {
+    "id": "int-data-pipelines",
+    "title": "Data Engineering & Analytics Intern",
+    "department": "Data Science",
+    "location": "Remote (US)",
+    "duration": "12 Weeks · Summer 2027",
+    "stipendMonthlyUsd": 4700,
+    "spotsRemaining": 4,
+    "deadline": "2027-02-20",
+    "summary": "Process anonymized career outcome datasets stored in Amazon S3 Glacier and build cohort completion reporting pipelines.",
+    "skills": [
+      "Python",
+      "SQL",
+      "S3 Parquet",
+      "ETL"
+    ],
+    "status": "Open"
+  },
+  {
+    "id": "int-sre-reliability",
+    "title": "Site Reliability Engineering Intern",
+    "department": "Engineering",
+    "location": "On-Site · San Francisco, CA",
+    "duration": "12 Weeks · Spring 2027",
+    "stipendMonthlyUsd": 4900,
+    "spotsRemaining": 1,
+    "deadline": "2027-01-20",
+    "summary": "Maintain systemd service resilience, EBS gp3 IOPS tuning, and automated CloudWatch alerting for portal virtual machines.",
+    "skills": [
+      "systemd",
+      "Bash",
+      "Prometheus",
+      "EBS"
+    ],
+    "status": "Paused"
+  }
+]

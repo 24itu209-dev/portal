@@ -1,0 +1,2308 @@
+[
+  {
+    "id": "crs-free-c-programming",
+    "code": "FREE-SWE-101",
+    "title": "C Programming, Pointers & Memory Systems Video Course (Free)",
+    "category": "Software Engineering",
+    "isFree": true,
+    "summary": "Foundational video series teaching C syntax, pointer arithmetic, stack vs heap allocation, structs, file I/O, and GCC debugging.",
+    "modules": [
+      "Module 1: C Syntax, Loops, Functions & Arrays",
+      "Module 2: Pointers, Memory Addresses & Dynamic Malloc",
+      "Module 3: Structs, Linked Lists & Bitwise Operations",
+      "Module 4: File I/O, Makefiles & Valgrind Memory Check"
+    ],
+    "skills": [
+      "C",
+      "Pointers",
+      "Memory Management",
+      "GCC"
+    ],
+    "mentorTitle": "Systems & Languages Mentors",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-free-cpp-oop",
+    "code": "FREE-SWE-102",
+    "title": "C++ Object-Oriented Programming, STL & Algorithms Lab (Free)",
+    "category": "Software Engineering",
+    "isFree": true,
+    "summary": "Complimentary C++17/20 video course covering classes, inheritance, polymorphism, templates, STL containers, and algorithmic problem solving.",
+    "modules": [
+      "Module 1: C++ References, Classes & Constructors",
+      "Module 2: Inheritance, Virtual Functions & Polymorphism",
+      "Module 3: STL Vectors, Maps, Sets & Iterators",
+      "Module 4: Smart Pointers & Coding Lab Project"
+    ],
+    "skills": [
+      "C++",
+      "OOP",
+      "STL",
+      "Data Structures"
+    ],
+    "mentorTitle": "C++ Systems Instructors",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-swe-python-fastapi",
+    "code": "TRK-SWE-201",
+    "title": "Python Core Programming, Automation & FastAPI Engineering",
+    "category": "Software Engineering",
+    "isFree": false,
+    "summary": "Master Python 3 OOP, decorators, async I/O, FastAPI microservices, Pydantic contracts, Celery task queues, and automated Pytest suites.",
+    "modules": [
+      "Python 3 Core, OOP, Generators & AsyncIO",
+      "FastAPI REST Contracts & JWT Authentication",
+      "Background Task Queues with Celery & Redis",
+      "SQLAlchemy ORM, Pytest & Docker Deployment"
+    ],
+    "skills": [
+      "Python",
+      "FastAPI",
+      "Pytest",
+      "SQLAlchemy",
+      "Docker"
+    ],
+    "mentorTitle": "Lead Python Platform Engineer",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 219,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 479,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Software Engineering 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 789,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Software Engineering 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-free-python-data",
+    "code": "FREE-DAI-101",
+    "title": "Python for Data Science, Pandas & SQL Video Course (Free)",
+    "category": "Data & AI",
+    "isFree": true,
+    "summary": "Complimentary Python video course teaching data cleaning with Pandas, NumPy arrays, analytical SQL window functions, and visual storytelling.",
+    "modules": [
+      "Module 1: Python Data Structures & NumPy Arrays",
+      "Module 2: DataFrames Cleaning & Merging with Pandas",
+      "Module 3: Analytical SQL Joins & Window Functions",
+      "Module 4: Exploratory Dashboard Mini-Project"
+    ],
+    "skills": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "SQL"
+    ],
+    "mentorTitle": "Data Analytics Video Mentors",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-aws-devops",
+    "code": "TRK-CLD-301",
+    "title": "AWS Cloud Architecture, EC2 & S3 DevOps Internship",
+    "category": "Cloud & DevOps",
+    "isFree": false,
+    "summary": "Production-grade training on EC2 virtual machines, S3 encrypted object storage, Cognito IAM boundaries, Terraform IaC, and Nginx HTTPS.",
+    "modules": [
+      "VPC Networking, EC2 Sizing & Linux Hardening",
+      "Amazon S3 Lifecycle, KMS & Presigned Workflows",
+      "Cognito User Pools & Least-Privilege IAM Roles",
+      "Terraform, CloudFormation & Automated CI/CD"
+    ],
+    "skills": [
+      "AWS EC2",
+      "Amazon S3",
+      "Terraform",
+      "IAM",
+      "Docker",
+      "Nginx"
+    ],
+    "mentorTitle": "Principal Cloud Architect · 12+ yrs AWS",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 249,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 549,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cloud & DevOps 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 899,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cloud & DevOps 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-swe-cpp-systems",
+    "code": "TRK-SWE-202",
+    "title": "Modern C++20 High-Performance & Concurrent Systems",
+    "category": "Software Engineering",
+    "isFree": false,
+    "summary": "Engineer low-latency C++20 engines with move semantics, lock-free concurrency, std::thread pools, CMake toolchains, and CPU cache tuning.",
+    "modules": [
+      "Modern C++20 Concepts, Move Semantics & RAII",
+      "Multithreading, Atomics & Thread-Pool Design",
+      "Network Sockets, Zero-Copy Buffers & Serialization",
+      "CMake, Sanitizers & Perf Profiling Labs"
+    ],
+    "skills": [
+      "C++",
+      "C++20",
+      "Multithreading",
+      "CMake",
+      "Low-Latency"
+    ],
+    "mentorTitle": "Principal C++ Systems Architect",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 259,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 569,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Software Engineering 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 929,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Software Engineering 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-swe-embedded-c",
+    "code": "TRK-SWE-203",
+    "title": "Embedded C, RTOS & Firmware Systems Engineering",
+    "category": "Software Engineering",
+    "isFree": false,
+    "summary": "Write deterministic Embedded C firmware for ARM microcontrollers, FreeRTOS task scheduling, UART/SPI/I2C drivers, and hardware timers.",
+    "modules": [
+      "Bare-Metal C Registers, Interrupts & DMA",
+      "FreeRTOS Tasks, Semaphores & Real-Time Timing",
+      "UART, SPI, I2C & CAN Bus Device Drivers",
+      "Hardware-in-the-Loop Debugging & Firmware OTA"
+    ],
+    "skills": [
+      "C",
+      "Embedded C",
+      "RTOS",
+      "ARM Cortex",
+      "Firmware"
+    ],
+    "mentorTitle": "Principal Embedded Firmware Lead",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 249,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 549,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Software Engineering 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 899,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Software Engineering 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-data-ai",
+    "code": "TRK-DAI-401",
+    "title": "Applied AI, Python Machine Learning & Cloud Data Pipelines",
+    "category": "Data & AI",
+    "isFree": false,
+    "summary": "Design end-to-end data ingestion lakes on Amazon S3, feature engineering workflows, Python ML models, and production MLOps.",
+    "modules": [
+      "Python Data Engineering & S3 Data Lakes",
+      "Supervised ML, Evaluation & Model Drift",
+      "RAG Pipelines, Embeddings & API Deployment",
+      "Executive BI Reporting & Production MLOps"
+    ],
+    "skills": [
+      "Python",
+      "SQL",
+      "PyTorch",
+      "S3 Parquet",
+      "MLOps"
+    ],
+    "mentorTitle": "Lead Data Scientist · Enterprise AI Labs",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 279,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 609,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Data & AI 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 999,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Data & AI 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-cybersecurity",
+    "code": "TRK-SEC-301",
+    "title": "Cloud Security, IAM Governance & SOC Operations",
+    "category": "Cybersecurity",
+    "isFree": false,
+    "summary": "Master enterprise threat modeling, AWS IAM policy auditing, Cognito zero-trust authentication, KMS key rotation, and SOC triage.",
+    "modules": [
+      "Identity & Access Management (Cognito + IAM)",
+      "Network Security Groups, WAF & TLS Hardening",
+      "Application Threat Modeling & Secure Code Review",
+      "CloudTrail Auditing & Incident Response Drills"
+    ],
+    "skills": [
+      "IAM",
+      "SIEM",
+      "VPC Security",
+      "KMS",
+      "OWASP"
+    ],
+    "mentorTitle": "Senior Security Architect · FinTech",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 259,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 569,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cybersecurity 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 929,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cybersecurity 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-java-spring",
+    "code": "TRK-ENT-201",
+    "title": "Enterprise Java 21, Spring Boot & Banking APIs",
+    "category": "Enterprise Systems",
+    "isFree": false,
+    "summary": "Production engineering in Java 21, Spring Boot microservices, Kafka event streaming, and resilient cloud deployments used by global banks.",
+    "modules": [
+      "Java 21 Concurrency & Object-Oriented Design",
+      "Spring Boot REST Services & Spring Security",
+      "Event-Driven Kafka & Transactional Databases",
+      "Containerization & Cloud VM Deployment"
+    ],
+    "skills": [
+      "Java",
+      "Spring Boot",
+      "Kafka",
+      "SQL",
+      "Docker"
+    ],
+    "mentorTitle": "Principal Enterprise Architect · FinTech",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 219,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 479,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Enterprise Systems 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 789,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Enterprise Systems 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-product-ux",
+    "code": "TRK-DES-180",
+    "title": "Enterprise Product Design, Figma Systems & Accessibility",
+    "category": "Design & Product",
+    "isFree": false,
+    "summary": "Create multi-screen SaaS design systems, WCAG AA accessible data workflows, interactive prototypes, and developer handoff specs.",
+    "modules": [
+      "Design Tokens, Typography & Grid Architecture",
+      "Complex Enterprise Dashboard & Checkout UX",
+      "WCAG AA Accessibility & Design QA",
+      "Interactive Figma Prototyping & Case Studies"
+    ],
+    "skills": [
+      "Figma",
+      "Design Systems",
+      "WCAG AA",
+      "UX Research",
+      "Prototyping"
+    ],
+    "mentorTitle": "Design Director · Enterprise SaaS",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 199,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 439,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Design & Product 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 719,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Design & Product 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-free-dsa-prep",
+    "code": "FREE-ENT-101",
+    "title": "DSA in C, C++ & Python + System Design Primer (Free)",
+    "category": "Enterprise Systems",
+    "isFree": true,
+    "summary": "Complimentary video prep covering arrays, trees, graphs, and dynamic programming in C, C++, and Python alongside scalable system design.",
+    "modules": [
+      "Module 1: Arrays, Trees & Graphs in C / C++",
+      "Module 2: Hash Maps, DP & Problem Solving in Python",
+      "Module 3: SQL Indexing, Caching & Load Balancers",
+      "Module 4: Mock Technical Interview Assessment"
+    ],
+    "skills": [
+      "C",
+      "C++",
+      "Python",
+      "Data Structures",
+      "System Design"
+    ],
+    "mentorTitle": "Engineering Career Readiness Guild",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-fullstack-ts",
+    "code": "TRK-SWE-204",
+    "title": "Full-Stack TypeScript, React 19 & Node.js Track",
+    "category": "Software Engineering",
+    "isFree": false,
+    "summary": "Build scalable React, Node.js, and Express SaaS applications backed by PostgreSQL databases, REST APIs, and automated integration tests.",
+    "modules": [
+      "TypeScript Architecture & Modern React State",
+      "Express API Design, RBAC & Session Security",
+      "Cloud Storage Integration & File Streaming",
+      "Observability, Load Testing & Production Release"
+    ],
+    "skills": [
+      "TypeScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "REST APIs"
+    ],
+    "mentorTitle": "Staff Software Engineer · Web Platforms",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 229,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 499,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Software Engineering 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 819,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Software Engineering 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-free-genai-prompting",
+    "code": "FREE-DAI-102",
+    "title": "Generative AI, Structured Outputs & RAG Foundations (Free)",
+    "category": "Data & AI",
+    "isFree": true,
+    "summary": "Live & recorded video examples building reliable LLM workflows, JSON schema outputs, vector embeddings, and evaluation test suites.",
+    "modules": [
+      "Module 1: LLM Reasoning, Context Windows & System Prompts",
+      "Module 2: Structured JSON Schema Outputs via SDK",
+      "Module 3: Document Chunking & Vector Similarity Search",
+      "Module 4: AI Quality Evaluation & Safety Guardrails"
+    ],
+    "skills": [
+      "Generative AI",
+      "Python",
+      "RAG",
+      "Embeddings"
+    ],
+    "mentorTitle": "Applied AI Engineers",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-free-aws-essentials",
+    "code": "FREE-CLD-101",
+    "title": "AWS Cloud Practitioner & S3 Storage Essentials (Free)",
+    "category": "Cloud & DevOps",
+    "isFree": true,
+    "summary": "Interactive video walkthrough of AWS EC2 virtual machines, Amazon S3 encrypted buckets, and least-privilege IAM roles with live architecture labs.",
+    "modules": [
+      "Module 1: Cloud Computing & EC2 VM Fundamentals",
+      "Module 2: Amazon S3 Buckets, Prefixes & Encryption",
+      "Module 3: IAM Users, Groups & Least-Privilege Roles",
+      "Module 4: Practical Lab & Verification Assessment"
+    ],
+    "skills": [
+      "AWS Cloud",
+      "Amazon S3",
+      "IAM",
+      "EC2"
+    ],
+    "mentorTitle": "Cloud Foundation Instructors",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-free-sec-basics",
+    "code": "FREE-SEC-101",
+    "title": "Cybersecurity Foundations, Networking & TLS Video Lab (Free)",
+    "category": "Cybersecurity",
+    "isFree": true,
+    "summary": "Free video sessions explaining TCP/IP packet inspection, TLS handshakes, OWASP Top 10 risks, and secure SSH bastion workflows.",
+    "modules": [
+      "Module 1: TCP/IP, DNS & Firewall Rules Explained",
+      "Module 2: HTTPS TLS Certificates & Encryption Basics",
+      "Module 3: OWASP Top 10 Injection & Auth Vulnerabilities",
+      "Module 4: Packet Inspection & Hardening Checklist"
+    ],
+    "skills": [
+      "Networking",
+      "TLS",
+      "OWASP",
+      "Linux Security"
+    ],
+    "mentorTitle": "Security Education Team",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-free-sql-postgres",
+    "code": "FREE-ENT-102",
+    "title": "PostgreSQL Database Design & Transactions Video Lab (Free)",
+    "category": "Enterprise Systems",
+    "isFree": true,
+    "summary": "Free hands-on video tutorial on relational normalization, ACID transactions, EXPLAIN ANALYZE indexing, and backup strategies.",
+    "modules": [
+      "Module 1: Relational Schemas, Foreign Keys & Constraints",
+      "Module 2: ACID Transactions & Isolation Levels",
+      "Module 3: B-Tree Indexes & EXPLAIN Query Tuning",
+      "Module 4: Database Migration & Backup Walkthrough"
+    ],
+    "skills": [
+      "PostgreSQL",
+      "SQL",
+      "Indexing",
+      "Data Modeling"
+    ],
+    "mentorTitle": "Database Reliability Mentors",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-free-figma-basics",
+    "code": "FREE-DES-101",
+    "title": "Figma Auto-Layout, Components & UI Tokens Video Lab (Free)",
+    "category": "Design & Product",
+    "isFree": true,
+    "summary": "Free interactive video sessions demonstrating responsive Figma auto-layout frames, reusable component variants, and design token handoff.",
+    "modules": [
+      "Module 1: Figma Frames, Grids & Auto-Layout Mastery",
+      "Module 2: Color, Typography & Spacing Variables",
+      "Module 3: Reusable Button, Input & Card Variants",
+      "Module 4: Developer Inspect & Handoff Walkthrough"
+    ],
+    "skills": [
+      "Figma",
+      "Auto-Layout",
+      "Design Tokens",
+      "UI Design"
+    ],
+    "mentorTitle": "Design Systems Mentors",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-swe-golang-dist",
+    "code": "TRK-SWE-205",
+    "title": "Go (Golang) High-Concurrency Microservices & gRPC",
+    "category": "Software Engineering",
+    "isFree": false,
+    "summary": "Master goroutines, worker pools, gRPC protocol buffers, Redis distributed locks, and ultra-low-latency backend services.",
+    "modules": [
+      "Go Concurrency, Channels & Context Cancellation",
+      "gRPC Contracts, Protobuf & Envoy Routing",
+      "Distributed Caching with Redis & Rate Limiters",
+      "Benchmarking, Profiling (pprof) & Container Builds"
+    ],
+    "skills": [
+      "Go",
+      "gRPC",
+      "Redis",
+      "Microservices",
+      "Docker"
+    ],
+    "mentorTitle": "Senior Backend Systems Engineer",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 259,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 569,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Software Engineering 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 929,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Software Engineering 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-dai-llm-agents",
+    "code": "TRK-DAI-402",
+    "title": "Enterprise RAG Systems, AI Agents & Function Calling",
+    "category": "Data & AI",
+    "isFree": false,
+    "summary": "Build production retrieval-augmented generation and tool-calling enterprise copilots with hybrid search, reranking, and latency budgets.",
+    "modules": [
+      "Hybrid Vector + Keyword Search & Reranking",
+      "Multi-Step Tool Use & Function Calling Workflows",
+      "Automated Eval Harnesses & Hallucination Audits",
+      "Streaming SSE Endpoints & Cost Telemetry"
+    ],
+    "skills": [
+      "LLM Engineering",
+      "Vector DB",
+      "Python",
+      "TypeScript",
+      "Evals"
+    ],
+    "mentorTitle": "Staff Applied AI Architect",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 289,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 639,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Data & AI 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 1039,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Data & AI 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-free-docker-k8s",
+    "code": "FREE-CLD-102",
+    "title": "Docker Containers & Kubernetes Live Video Starter (Free)",
+    "category": "Cloud & DevOps",
+    "isFree": true,
+    "summary": "Free recorded & live video series covering container images, multi-stage Dockerfiles, pod scheduling, and local cluster debugging.",
+    "modules": [
+      "Module 1: Linux Containers vs Virtual Machines",
+      "Module 2: Multi-Stage Dockerfiles & Image Hardening",
+      "Module 3: Kubernetes Pods, Services & Deployments",
+      "Module 4: Live Cluster Troubleshooting Video Lab"
+    ],
+    "skills": [
+      "Docker",
+      "Kubernetes",
+      "Containers",
+      "YAML"
+    ],
+    "mentorTitle": "DevOps Platform Mentors",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-free-iam-zero-trust",
+    "code": "FREE-SEC-102",
+    "title": "Cloud IAM, Cognito & Least-Privilege Access Control (Free)",
+    "category": "Cybersecurity",
+    "isFree": true,
+    "summary": "Interactive free track breaking down AWS IAM policy evaluation logic, Cognito JWT tokens, and preventing privilege escalation.",
+    "modules": [
+      "Module 1: Authentication vs Authorization & JWT Claims",
+      "Module 2: Reading & Writing AWS IAM JSON Policies",
+      "Module 3: Separating Admin vs Regular User Roles",
+      "Module 4: IAM Audit Simulator & Policy Quiz"
+    ],
+    "skills": [
+      "AWS IAM",
+      "Cognito",
+      "JWT",
+      "Zero Trust"
+    ],
+    "mentorTitle": "IAM Architecture Guild",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-ent-dotnet-cloud",
+    "code": "TRK-ENT-202",
+    "title": "C# & .NET 9 Enterprise Web APIs & Distributed Microservices",
+    "category": "Enterprise Systems",
+    "isFree": false,
+    "summary": "Build high-performance C# .NET microservices with Entity Framework Core, MediatR clean architecture, and cloud container orchestration.",
+    "modules": [
+      "Clean Architecture & C# Async Patterns",
+      "ASP.NET Core Web APIs & Minimal Endpoints",
+      "EF Core Performance, Dapper & SQL Tuning",
+      "OpenTelemetry Tracing & Container Releases"
+    ],
+    "skills": [
+      "C#",
+      ".NET 9",
+      "SQL Server",
+      "Docker",
+      "Clean Architecture"
+    ],
+    "mentorTitle": "Principal .NET Architect",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 229,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 499,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Enterprise Systems 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 819,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Enterprise Systems 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-free-pm-agile",
+    "code": "FREE-DES-102",
+    "title": "Product Discovery, PRDs & Agile Execution Video Primer (Free)",
+    "category": "Design & Product",
+    "isFree": true,
+    "summary": "Complimentary product management primer covering customer problem interviews, crisp PRD specs, sprint slicing, and outcome metrics.",
+    "modules": [
+      "Module 1: User Pain Discovery & Opportunity Sizing",
+      "Module 2: Writing Engineering-Ready PRDs",
+      "Module 3: Agile Sprint Planning & Tradeoff Triage",
+      "Module 4: Product Metrics & Launch Retrospective"
+    ],
+    "skills": [
+      "Product Management",
+      "PRDs",
+      "Agile",
+      "Metrics"
+    ],
+    "mentorTitle": "Product Leadership Guild",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 0,
+        "internshipWeeks": 1,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product Free Video Certificate (100%)"
+      },
+      "3": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product Free Video Certificate (100%)"
+      },
+      "6": {
+        "feeUsd": 0,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product Free Video Certificate (100%)"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-swe-react-native",
+    "code": "TRK-SWE-206",
+    "title": "Cross-Platform Mobile Engineering with React Native & Expo",
+    "category": "Software Engineering",
+    "isFree": false,
+    "summary": "Deliver native iOS and Android apps with offline storage sync, biometric authentication, push notifications, and mobile CI pipelines.",
+    "modules": [
+      "Navigation Architecture & Native Gesture Systems",
+      "Offline-First Sync & Secure Keychain Storage",
+      "Push Notifications, Deep Links & Media Uploads",
+      "EAS Build Pipelines & App Store Release QA"
+    ],
+    "skills": [
+      "React Native",
+      "TypeScript",
+      "Mobile CI",
+      "REST APIs"
+    ],
+    "mentorTitle": "Mobile Engineering Lead",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 239,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 529,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Software Engineering 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 859,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Software Engineering 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-dai-spark-lakehouse",
+    "code": "TRK-DAI-403",
+    "title": "Apache Spark, Kafka Streaming & Cloud Lakehouse",
+    "category": "Data & AI",
+    "isFree": false,
+    "summary": "Process terabyte-scale streaming and batch datasets with PySpark, Apache Iceberg tables on S3, and real-time Kafka pipelines.",
+    "modules": [
+      "Distributed Dataframes & PySpark Tuning",
+      "Kafka Event Ingestion & Schema Registry",
+      "Apache Iceberg Lakehouse & S3 Partitioning",
+      "Airflow Orchestration & Data Quality SLAs"
+    ],
+    "skills": [
+      "PySpark",
+      "Apache Kafka",
+      "Python",
+      "Iceberg",
+      "AWS S3"
+    ],
+    "mentorTitle": "Principal Data Platform Engineer",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 269,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 589,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Data & AI 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 969,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Data & AI 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-cld-eks-k8s",
+    "code": "TRK-CLD-302",
+    "title": "Kubernetes, AWS EKS & GitOps Platform Engineering",
+    "category": "Cloud & DevOps",
+    "isFree": false,
+    "summary": "Operate multi-zone Amazon EKS clusters using Helm charts, ArgoCD GitOps pipelines, Prometheus metrics, and zero-downtime canary rollouts.",
+    "modules": [
+      "Amazon EKS Control Plane & Node Auto-Scaling",
+      "Helm Charts, Kustomize & Ingress Controllers",
+      "ArgoCD GitOps & Progressive Canary Delivery",
+      "Prometheus, Grafana & Incident SLA Drills"
+    ],
+    "skills": [
+      "Kubernetes",
+      "AWS EKS",
+      "Helm",
+      "ArgoCD",
+      "Prometheus"
+    ],
+    "mentorTitle": "Staff Site Reliability Engineer",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 269,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 589,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cloud & DevOps 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 969,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cloud & DevOps 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-sec-appsec-devsecops",
+    "code": "TRK-SEC-302",
+    "title": "Application Security (AppSec) & DevSecOps CI Pipelines",
+    "category": "Cybersecurity",
+    "isFree": false,
+    "summary": "Embed SAST/DAST scanning, SBOM supply-chain verification, secret detection, and container image signing into CI/CD pipelines.",
+    "modules": [
+      "Secure SDLC & Threat Modeling Frameworks",
+      "SAST, Dependency Auditing & SBOM Generation",
+      "API Security Testing (BOLA, SSRF, Auth Bypass)",
+      "Container Signing & Admission Policy Controls"
+    ],
+    "skills": [
+      "AppSec",
+      "DevSecOps",
+      "OWASP",
+      "SAST",
+      "Docker Security"
+    ],
+    "mentorTitle": "Staff Product Security Engineer",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 249,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 549,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cybersecurity 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 899,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cybersecurity 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-ent-kafka-eda",
+    "code": "TRK-ENT-203",
+    "title": "Event-Driven Systems with Apache Kafka & Sagas",
+    "category": "Enterprise Systems",
+    "isFree": false,
+    "summary": "Architect fault-tolerant enterprise payment ledgers and inventory pipelines with Kafka partitions, outbox pattern, and saga orchestration.",
+    "modules": [
+      "Kafka Brokers, Partitions & Consumer Groups",
+      "Transactional Outbox & Exactly-Once Semantics",
+      "Distributed Sagas & Dead-Letter Recovery",
+      "High-Throughput Backpressure Testing"
+    ],
+    "skills": [
+      "Apache Kafka",
+      "Distributed Systems",
+      "Java",
+      "Event Sourcing"
+    ],
+    "mentorTitle": "Distinguished Messaging Engineer",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 259,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 569,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Enterprise Systems 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 929,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Enterprise Systems 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-des-ux-research",
+    "code": "TRK-DES-181",
+    "title": "Enterprise UX Research, Usability Testing & Synthesis",
+    "category": "Design & Product",
+    "isFree": false,
+    "summary": "Plan moderated usability studies, task-completion benchmarks, diary studies, and stakeholder insight readouts for B2B products.",
+    "modules": [
+      "Research Plans, Screeners & Unbiased Scripts",
+      "Moderated Usability Sessions & Think-Aloud Protocols",
+      "Affinity Synthesis & Severity Prioritization",
+      "Executive Readouts & Impact Measurement"
+    ],
+    "skills": [
+      "UX Research",
+      "Usability Testing",
+      "Synthesis",
+      "B2B UX"
+    ],
+    "mentorTitle": "Principal UX Researcher",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 209,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 459,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Design & Product 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 749,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Design & Product 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-swe-qa-sdet",
+    "code": "TRK-SWE-207",
+    "title": "SDET Test Automation, Playwright & Performance Engineering",
+    "category": "Software Engineering",
+    "isFree": false,
+    "summary": "Design resilient UI, API contract, and k6 load-testing frameworks integrated directly into continuous deployment pipelines.",
+    "modules": [
+      "Playwright Page Object Patterns & Visual Regression",
+      "REST API Contract & Schema Verification Suites",
+      "k6 Load Testing & Latency Percentile Analysis",
+      "Parallel CI Sharding & Flake Detection"
+    ],
+    "skills": [
+      "Playwright",
+      "TypeScript",
+      "k6",
+      "CI/CD",
+      "QA Engineering"
+    ],
+    "mentorTitle": "Principal QA & Release Engineer",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 199,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Software Engineering 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 439,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Software Engineering 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 719,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Software Engineering 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-dai-mlops-kubeflow",
+    "code": "TRK-DAI-404",
+    "title": "MLOps, C++/ONNX Model Serving & Feature Stores",
+    "category": "Data & AI",
+    "isFree": false,
+    "summary": "Productionize machine learning with automated training DAGs, C++ ONNX Runtime inference, model registries, and canary rollouts.",
+    "modules": [
+      "Feature Stores & Reproducible Training Pipelines",
+      "Model Versioning, C++ ONNX Runtime & Quantization",
+      "Low-Latency Model Serving & Batch Scoring",
+      "Drift Monitoring & Automated Retraining Triggers"
+    ],
+    "skills": [
+      "MLOps",
+      "Python",
+      "C++",
+      "ONNX",
+      "Kubernetes"
+    ],
+    "mentorTitle": "ML Infrastructure Lead",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 279,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 609,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Data & AI 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 999,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Data & AI 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-cld-terraform-iac",
+    "code": "TRK-CLD-303",
+    "title": "Terraform Multi-Cloud IaC & Enterprise Automation",
+    "category": "Cloud & DevOps",
+    "isFree": false,
+    "summary": "Design modular Terraform codebases with remote S3 state locking, OPA policy-as-code guardrails, and automated drift detection.",
+    "modules": [
+      "Terraform State Backends & Module Composition",
+      "Multi-Region VPC, ALB & PrivateLink Blueprints",
+      "OPA Policy Guardrails & Plan Validation CI",
+      "Enterprise Disaster Recovery Automation"
+    ],
+    "skills": [
+      "Terraform",
+      "HCL",
+      "AWS VPC",
+      "OPA",
+      "GitHub Actions"
+    ],
+    "mentorTitle": "Infrastructure Automation Lead",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 239,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 529,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cloud & DevOps 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 859,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cloud & DevOps 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-sec-soc-blue-team",
+    "code": "TRK-SEC-303",
+    "title": "SOC Analyst, SIEM Threat Hunting & Incident Response",
+    "category": "Cybersecurity",
+    "isFree": false,
+    "summary": "Detect, triage, and contain real-world security incidents using Splunk/SIEM correlation rules, EDR telemetry, and MITRE ATT&CK.",
+    "modules": [
+      "MITRE ATT&CK Mapping & Telemetry Sources",
+      "SIEM Correlation Queries & Alert Triage",
+      "Cloud & Endpoint Forensics Containment Drills",
+      "Executive Incident Reporting & Recovery"
+    ],
+    "skills": [
+      "SIEM",
+      "Splunk",
+      "MITRE ATT&CK",
+      "Incident Response"
+    ],
+    "mentorTitle": "SOC Operations Director",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 239,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 529,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cybersecurity 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 859,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cybersecurity 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-ent-sap-btp",
+    "code": "TRK-ENT-204",
+    "title": "SAP S/4HANA Integration & Cloud Extension Development",
+    "category": "Enterprise Systems",
+    "isFree": false,
+    "summary": "Develop side-by-side cloud extensions, OData v4 service integrations, and enterprise ERP automation workflows for global consultancies.",
+    "modules": [
+      "ERP Core Processes & OData API Architecture",
+      "Cloud Application Programming Model Services",
+      "Event Mesh Integrations & Role Security",
+      "Enterprise Transport & Release Governance"
+    ],
+    "skills": [
+      "SAP BTP",
+      "OData",
+      "Enterprise ERP",
+      "Node.js",
+      "APIs"
+    ],
+    "mentorTitle": "Enterprise ERP Solutions Lead",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 269,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 589,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Enterprise Systems 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 969,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Enterprise Systems 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-des-product-mgmt",
+    "code": "TRK-DES-182",
+    "title": "Technical Product Management for Cloud & AI Platforms",
+    "category": "Design & Product",
+    "isFree": false,
+    "summary": "Lead cross-functional engineering squads building API products, AI workflows, pricing tiers, and enterprise roadmap prioritization.",
+    "modules": [
+      "Platform Strategy, APIs & Developer Personas",
+      "AI Feature Feasibility, Evals & Cost Modeling",
+      "SaaS Packaging, Tiering & Funnel Analytics",
+      "Executive Roadmap Reviews & Go-to-Market"
+    ],
+    "skills": [
+      "Technical PM",
+      "Roadmaps",
+      "SQL Analytics",
+      "AI Product",
+      "GTM"
+    ],
+    "mentorTitle": "Director of Product Management",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 249,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 549,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Design & Product 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 899,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Design & Product 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-dai-dbt-analytics",
+    "code": "TRK-DAI-405",
+    "title": "Modern Analytics Engineering — dbt, Snowflake & BI",
+    "category": "Data & AI",
+    "isFree": false,
+    "summary": "Transform raw operational events into executive dimensional data marts using dbt Core, Snowflake SQL, and automated lineage tests.",
+    "modules": [
+      "Dimensional Modeling (Kimball) & Star Schemas",
+      "dbt Models, Macros, Snapshots & Schema Tests",
+      "Snowflake Warehousing & Query Cost Tuning",
+      "Executive KPI Dashboards & Stakeholder Storytelling"
+    ],
+    "skills": [
+      "dbt",
+      "Snowflake",
+      "SQL",
+      "Data Modeling",
+      "BI"
+    ],
+    "mentorTitle": "Senior Analytics Engineering Manager",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 239,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 529,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Data & AI 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 859,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Data & AI 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-cld-azure-hybrid",
+    "code": "TRK-CLD-304",
+    "title": "Microsoft Azure Cloud & Hybrid Enterprise Infrastructure",
+    "category": "Cloud & DevOps",
+    "isFree": false,
+    "summary": "Deploy production Azure Virtual Networks, AKS workloads, Entra ID role-based access, and cross-cloud observability pipelines.",
+    "modules": [
+      "Azure Resource Manager, Bicep & VNet Peering",
+      "Azure Kubernetes Service (AKS) & Key Vault",
+      "Entra ID Conditional Access & Workload Identity",
+      "Azure Monitor & Hybrid Cost Governance"
+    ],
+    "skills": [
+      "Azure",
+      "Bicep",
+      "AKS",
+      "Entra ID",
+      "Linux"
+    ],
+    "mentorTitle": "Azure Solutions Architect",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 249,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 549,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cloud & DevOps 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 899,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cloud & DevOps 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-sec-pentest-ethical",
+    "code": "TRK-SEC-304",
+    "title": "Ethical Hacking, Python Security Scripting & Pentesting",
+    "category": "Cybersecurity",
+    "isFree": false,
+    "summary": "Conduct authorized penetration tests with Python security automation, Burp Suite web/API audits, and C memory-safety exploit analysis.",
+    "modules": [
+      "Reconnaissance, Python Automation & Auth Enumeration",
+      "Exploiting & Patching Injection & Memory Flaws (C)",
+      "Cloud Metadata (IMDSv2) & Bucket Misconfigurations",
+      "Professional Pentest Reporting & Retesting"
+    ],
+    "skills": [
+      "Penetration Testing",
+      "Python",
+      "C Security",
+      "Burp Suite"
+    ],
+    "mentorTitle": "Principal Offensive Security Lead",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 269,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 589,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cybersecurity 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 969,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cybersecurity 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-ent-salesforce-crm",
+    "code": "TRK-ENT-205",
+    "title": "Salesforce Apex, Lightning Web Components & CRM Cloud",
+    "category": "Enterprise Systems",
+    "isFree": false,
+    "summary": "Build custom enterprise CRM workflows using Lightning Web Components, Apex triggers, platform events, and external REST callouts.",
+    "modules": [
+      "Data Modeling, Governor Limits & SOQL Tuning",
+      "Apex Services, Async Batch & Platform Events",
+      "Lightning Web Components (LWC) UI Engineering",
+      "CI/CD Packaging & Sandbox Release Flows"
+    ],
+    "skills": [
+      "Salesforce",
+      "Apex",
+      "LWC",
+      "SOQL",
+      "CRM Architecture"
+    ],
+    "mentorTitle": "Certified Enterprise CRM Architect",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 239,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 529,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Enterprise Systems 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 859,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Enterprise Systems 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-des-accessibility-wcag",
+    "code": "TRK-DES-183",
+    "title": "Digital Accessibility Engineering & WCAG 2.2 AA Auditing",
+    "category": "Design & Product",
+    "isFree": false,
+    "summary": "Audit and remediate enterprise web apps for screen readers, keyboard navigation, color contrast, and ARIA widget compliance.",
+    "modules": [
+      "WCAG 2.2 AA Guidelines & Semantic Landmarks",
+      "Keyboard Focus Trapping & ARIA Patterns",
+      "NVDA / VoiceOver Screen Reader Audits",
+      "Automated Axe CI Checks & VPAT Reporting"
+    ],
+    "skills": [
+      "WCAG 2.2",
+      "ARIA",
+      "Accessibility QA",
+      "HTML5",
+      "Figma"
+    ],
+    "mentorTitle": "Principal Accessibility Specialist",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 199,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 439,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Design & Product 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 719,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Design & Product 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-dai-computer-vision",
+    "code": "TRK-DAI-406",
+    "title": "Deep Learning, OpenCV & Real-Time Computer Vision Track",
+    "category": "Data & AI",
+    "isFree": false,
+    "summary": "Train and deploy object detection, OCR document parsing, and visual inspection pipelines for industrial and robotics engineering teams.",
+    "modules": [
+      "Convolutional & Vision Transformer Architectures",
+      "Document OCR & Structured Extraction Pipelines",
+      "Model Quantization & Edge Inference Tuning",
+      "Dataset Labeling QA & Precision/Recall Audits"
+    ],
+    "skills": [
+      "PyTorch",
+      "Computer Vision",
+      "OpenCV",
+      "Python",
+      "C++"
+    ],
+    "mentorTitle": "Senior CV Research Engineer",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 269,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 589,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Data & AI 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 969,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Data & AI 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-cld-gcp-sre",
+    "code": "TRK-CLD-305",
+    "title": "Google Cloud Platform, GKE & Site Reliability Track",
+    "category": "Cloud & DevOps",
+    "isFree": false,
+    "summary": "Master Cloud Run serverless containers, GKE Autopilot, Cloud Load Balancing, SLO error budgets, and production chaos testing.",
+    "modules": [
+      "GCP Projects, IAM Hierarchies & Cloud VPC",
+      "GKE Autopilot & Cloud Run Microservices",
+      "Cloud SQL, Pub/Sub & Global Load Balancing",
+      "SLO Error Budgets & SRE On-Call Playbooks"
+    ],
+    "skills": [
+      "GCP",
+      "GKE",
+      "Cloud Run",
+      "SRE",
+      "Terraform"
+    ],
+    "mentorTitle": "Google Cloud SRE Mentor",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 259,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 569,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cloud & DevOps 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 929,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cloud & DevOps 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-sec-k8s-cloud-native",
+    "code": "TRK-SEC-305",
+    "title": "Kubernetes & Container Runtime Security Engineering",
+    "category": "Cybersecurity",
+    "isFree": false,
+    "summary": "Harden production Kubernetes clusters using NetworkPolicies, eBPF runtime detection (Falco), Pod Security Standards, and mTLS.",
+    "modules": [
+      "Container Escape Prevention & Non-Root Runtimes",
+      "Kubernetes RBAC, Secrets KMS & NetworkPolicies",
+      "Runtime Intrusion Detection with Falco & eBPF",
+      "Service Mesh mTLS & Cluster Compliance Benchmarks"
+    ],
+    "skills": [
+      "Kubernetes Security",
+      "Falco",
+      "mTLS",
+      "RBAC",
+      "Linux"
+    ],
+    "mentorTitle": "Cloud-Native Security Architect",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 269,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 589,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cybersecurity 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 969,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cybersecurity 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-ent-postgres-dba",
+    "code": "TRK-ENT-206",
+    "title": "High-Availability PostgreSQL, Partitioning & Replication",
+    "category": "Enterprise Systems",
+    "isFree": false,
+    "summary": "Administer mission-critical PostgreSQL clusters with streaming replicas, table partitioning, connection pooling, and zero-downtime upgrades.",
+    "modules": [
+      "MVCC Internals, Vacuum Tuning & Bloat Control",
+      "Range/Hash Partitioning & PgBouncer Pooling",
+      "Streaming Replication, Failover & Point-in-Time Recovery",
+      "Amazon RDS & Aurora Production Operations"
+    ],
+    "skills": [
+      "PostgreSQL",
+      "AWS RDS",
+      "PgBouncer",
+      "Database HA",
+      "SQL"
+    ],
+    "mentorTitle": "Principal Database Architect",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 249,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 549,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Enterprise Systems 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 899,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Enterprise Systems 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-des-design-tokens",
+    "code": "TRK-DES-184",
+    "title": "Multi-Brand Design Systems & Figma-to-Code Automation",
+    "category": "Design & Product",
+    "isFree": false,
+    "summary": "Bridge Figma variables and Style Dictionary JSON pipelines into versioned React and Tailwind component libraries.",
+    "modules": [
+      "Semantic Token Taxonomy & Dark/Light Modes",
+      "Style Dictionary & Automated GitHub Token Sync",
+      "Storybook Visual Testing & Component APIs",
+      "Adoption Governance & Versioning Strategy"
+    ],
+    "skills": [
+      "Design Systems",
+      "Style Dictionary",
+      "Storybook",
+      "Figma",
+      "React"
+    ],
+    "mentorTitle": "Design Systems Engineering Lead",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 229,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 499,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Design & Product 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 819,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Design & Product 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-dai-nlp-search",
+    "code": "TRK-DAI-407",
+    "title": "Enterprise Search, NLP & Recommendation Engines",
+    "category": "Data & AI",
+    "isFree": false,
+    "summary": "Design personalized ranking models, semantic embeddings search, and two-tower recommender pipelines for high-traffic consumer apps.",
+    "modules": [
+      "Tokenization, Embeddings & Semantic Ranking",
+      "Collaborative Filtering & Two-Tower Recommenders",
+      "A/B Experimentation & Offline NDCG Metrics",
+      "Real-Time Feature Lookup & Serving APIs"
+    ],
+    "skills": [
+      "NLP",
+      "Recommendations",
+      "Python",
+      "Vector Search",
+      "SQL"
+    ],
+    "mentorTitle": "Principal Search & Ranking Scientist",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 259,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Data & AI 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 569,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Data & AI 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 929,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Data & AI 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-cld-serverless",
+    "code": "TRK-CLD-306",
+    "title": "AWS Serverless Architecture — Lambda, API Gateway & DynamoDB",
+    "category": "Cloud & DevOps",
+    "isFree": false,
+    "summary": "Architect event-driven serverless applications handling millions of requests using AWS Lambda, Step Functions, EventBridge, and DynamoDB.",
+    "modules": [
+      "Event-Driven Design with EventBridge & SQS",
+      "AWS Lambda Performance, Layers & Cold-Start Tuning",
+      "DynamoDB Single-Table Modeling & Streams",
+      "Step Functions Orchestration & SAM Deployment"
+    ],
+    "skills": [
+      "AWS Lambda",
+      "DynamoDB",
+      "API Gateway",
+      "EventBridge",
+      "AWS SAM"
+    ],
+    "mentorTitle": "Serverless Principal Engineer",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 229,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 499,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cloud & DevOps 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 819,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cloud & DevOps 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-sec-grc-compliance",
+    "code": "TRK-SEC-306",
+    "title": "Enterprise Cloud Governance, SOC 2 & ISO 27001 Auditing",
+    "category": "Cybersecurity",
+    "isFree": false,
+    "summary": "Automate continuous compliance evidence collection for SOC 2 Type II, ISO 27001, and GDPR across AWS cloud environments.",
+    "modules": [
+      "Security Control Frameworks (SOC 2 & ISO 27001)",
+      "Automated Cloud Config Compliance Checks",
+      "Vendor Risk Management & Data Privacy Controls",
+      "Audit Evidence Preparation & Walkthroughs"
+    ],
+    "skills": [
+      "SOC 2",
+      "ISO 27001",
+      "AWS Config",
+      "GRC",
+      "Risk Management"
+    ],
+    "mentorTitle": "Information Security Compliance Lead",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 219,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 479,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cybersecurity 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 789,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cybersecurity 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-ent-payments-fintech",
+    "code": "TRK-ENT-207",
+    "title": "FinTech Payment Ledgers, Idempotency & Reconciliation",
+    "category": "Enterprise Systems",
+    "isFree": false,
+    "summary": "Engineer double-entry accounting ledgers, PCI-aware checkout APIs, retry-safe idempotency keys, and daily settlement reconciliation.",
+    "modules": [
+      "Double-Entry Ledger Schema & Immutability",
+      "Idempotent Payment APIs & Webhook Verification",
+      "Automated Settlement & Exception Reconciliation",
+      "Compliance Audit Logs & Rate Controls"
+    ],
+    "skills": [
+      "FinTech",
+      "Double-Entry Ledger",
+      "PostgreSQL",
+      "APIs",
+      "Security"
+    ],
+    "mentorTitle": "VP FinTech Platform Engineering",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 269,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Enterprise Systems 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 589,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Enterprise Systems 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 969,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Enterprise Systems 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-des-growth-analytics",
+    "code": "TRK-DES-185",
+    "title": "Product Analytics, A/B Experimentation & Funnel UX",
+    "category": "Design & Product",
+    "isFree": false,
+    "summary": "Instrument activation funnels, design statistically rigorous A/B experiments, and optimize onboarding conversion in SaaS products.",
+    "modules": [
+      "Event Taxonomy & Activation Funnel Tracking",
+      "Cohort Retention & Behavioral Segmentation",
+      "Hypothesis Design & A/B Sample Sizing",
+      "Onboarding Flows & Checkout Drop-off Fixes"
+    ],
+    "skills": [
+      "Product Analytics",
+      "A/B Testing",
+      "SQL",
+      "Onboarding UX"
+    ],
+    "mentorTitle": "Staff Growth Product Manager",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 219,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 479,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Design & Product 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 789,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Design & Product 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-cld-finops-sre",
+    "code": "TRK-CLD-307",
+    "title": "Cloud Observability, OpenTelemetry & FinOps Engineering",
+    "category": "Cloud & DevOps",
+    "isFree": false,
+    "summary": "Instrument distributed microservices with OpenTelemetry, Grafana Tempo tracing, and automated AWS cost optimization guardrails.",
+    "modules": [
+      "OpenTelemetry Traces, Metrics & Structured Logs",
+      "Prometheus Alerting & Runbook Automation",
+      "AWS Compute Savings Plans & S3 Tiering FinOps",
+      "Production Chaos Engineering & Postmortems"
+    ],
+    "skills": [
+      "OpenTelemetry",
+      "Grafana",
+      "Datadog",
+      "FinOps",
+      "AWS"
+    ],
+    "mentorTitle": "Observability Engineering Lead",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 239,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cloud & DevOps 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 529,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cloud & DevOps 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 859,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cloud & DevOps 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-sec-iam-enterprise",
+    "code": "TRK-SEC-307",
+    "title": "Zero-Trust Workforce Identity, OIDC & SAML Federation",
+    "category": "Cybersecurity",
+    "isFree": false,
+    "summary": "Implement enterprise Single Sign-On, OAuth 2.1/OIDC token exchange, SCIM user provisioning, and hardware passkey rollouts.",
+    "modules": [
+      "OAuth 2.1 PKCE, OIDC & SAML 2.0 Flows",
+      "AWS Cognito, Okta & Identity Federation",
+      "SCIM Lifecycle Sync & Just-in-Time Elevation",
+      "Passkeys (WebAuthn) & Phishing-Resistant MFA"
+    ],
+    "skills": [
+      "OAuth 2.1",
+      "OIDC",
+      "SAML",
+      "Cognito",
+      "WebAuthn"
+    ],
+    "mentorTitle": "Identity Architect",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 249,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Cybersecurity 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 549,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Cybersecurity 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 899,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Cybersecurity 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  },
+  {
+    "id": "crs-des-technical-writing",
+    "code": "TRK-DES-186",
+    "title": "Developer Experience (DX), API Docs & Interactive Portals",
+    "category": "Design & Product",
+    "isFree": false,
+    "summary": "Craft OpenAPI reference portals, quickstart guides, architectural diagrams, and interactive SDK onboarding for cloud products.",
+    "modules": [
+      "Docs-as-Code Workflows & Information Architecture",
+      "OpenAPI 3.1 Specs & Interactive Code Samples",
+      "SDK Onboarding & Time-to-First-Call Optimization",
+      "Architecture Diagrams & Changelog Strategy"
+    ],
+    "skills": [
+      "OpenAPI",
+      "Developer Docs",
+      "UX Writing",
+      "Markdown",
+      "APIs"
+    ],
+    "mentorTitle": "Head of Developer Experience",
+    "pricingByPeriod": {
+      "1": {
+        "feeUsd": 189,
+        "internshipWeeks": 2,
+        "projectsCount": 1,
+        "credentialTitle": "Design & Product 1-Month Foundation Certificate"
+      },
+      "3": {
+        "feeUsd": 419,
+        "internshipWeeks": 6,
+        "projectsCount": 3,
+        "credentialTitle": "Design & Product 3-Month Professional Diploma"
+      },
+      "6": {
+        "feeUsd": 679,
+        "internshipWeeks": 14,
+        "projectsCount": 5,
+        "credentialTitle": "Design & Product 6-Month Industry Immersion Track"
+      }
+    },
+    "status": "Active"
+  }
+]

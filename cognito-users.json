@@ -1,0 +1,14 @@
+[
+  {
+    "sub": "cog-4d53c2bf-a016-48c5-a4f5-311fb07c8338",
+    "email": "verify_1796054876330@example.com",
+    "name": "Verify User",
+    "passwordHash": "09963729a0ffdac5e940458e55a63cbf25828465187c36ea163e9f03aaf38fcb301288fc6e39b44a047147c122761b197208770083cfce5b68fe7e111f7d97bd",
+    "passwordSalt": "16342100f3747efa5f7d89e89c7495e9",
+    "group": "PortalUsers",
+    "role": "user",
+    "status": "UNCONFIRMED",
+    "verificationCode": "198282",
+    "createdAt": "2026-11-30T16:07:56.409Z"
+  }
+]

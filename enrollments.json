@@ -1,0 +1,35 @@
+[
+  {
+    "id": "enr-ca538fbb",
+    "receiptNumber": "RCP-2027-1446",
+    "courseId": "crs-aws-devops",
+    "courseTitle": "AWS Cloud Architecture, EC2 & S3 DevOps Internship",
+    "studyPeriodMonths": 1,
+    "studySchedule": "Weekday Live",
+    "startBatchDate": "2027-01-15",
+    "amountUsd": 249,
+    "paymentMethod": "UPI",
+    "paymentStatus": "Paid",
+    "applicantUserId": "cog-b091c422-41ff-4cb0-971b-73cb0bb5c9d5",
+    "applicantName": "yoga",
+    "applicantEmail": "24itu209@kahedu.edu.in",
+    "university": "karpagam",
+    "resumeKey": "resumes/1795453747089-yoga-resume-.docx",
+    "resumeFilename": "yoga resume .docx",
+    "status": "Enrolled",
+    "createdAt": "2026-11-23T17:09:07.298Z",
+    "courseCode": "TRK-CLD-301",
+    "isFree": false,
+    "modules": [
+      "VPC Networking, EC2 Sizing & Linux Hardening",
+      "Amazon S3 Lifecycle, KMS & Presigned Workflows",
+      "Cognito User Pools & Least-Privilege IAM Roles",
+      "Terraform, CloudFormation & Automated CI/CD"
+    ],
+    "completedModules": [],
+    "progressPercent": 0,
+    "credentialTitle": "Cloud Foundation Certificate",
+    "certificateId": null,
+    "certificateIssuedAt": null
+  }
+]

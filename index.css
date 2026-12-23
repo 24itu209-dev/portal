@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #060913;
+    background-image:
+      radial-gradient(ellipse 80% 55% at 15% -10%, rgba(56, 189, 248, 0.10), transparent 60%),
+      radial-gradient(ellipse 70% 50% at 88% 8%, rgba(99, 102, 241, 0.12), transparent 58%),
+      radial-gradient(ellipse 65% 45% at 50% 100%, rgba(16, 185, 129, 0.06), transparent 60%);
+    background-attachment: fixed;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
