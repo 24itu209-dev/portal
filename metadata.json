@@ -1,0 +1,6 @@
+{
+  "name": "CloudIntern Studio",
+  "description": "Create, configure, and preview an AWS EC2 Internship Portal virtual machine backed by Amazon S3 cloud storage, IAM instance profiles, and Terraform/Cloud-Init provisioning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
